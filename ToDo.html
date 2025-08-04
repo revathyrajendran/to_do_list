@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <!---bootstrap cdn and script-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!---google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Edu+SA+Hand:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style>
+    *{
+        background-color: greenyellow;
+        background-attachment: fixed;
+       
+    }
+    #main{
+        background-color: white;
+    }
+    #to{
+         background-color: white;
+    }
+    #to1{
+         background-color: white;
+    }
+    #to2{
+         background-color: white;
+    }
+    #to3{
+         background-color: white;
+    }
+    #to4{
+         background-color: white;
+    }
+    #to5{
+         background-color: white;
+    }
+    
+</style>
+</head>
+<body>
+    <div class="container mt-5 d-flex justify-content-center align-items-center" style="height: 100vh; width: 100%;">
+        <div class="row w-100">
+            <div class="col-4"></div>
+            
+            <div class="col-4 border border-3 border-solid border-black " id="main">
+                <h1 class=" to fs-normal fw-bold" id="to4" >To Do List</h1>
+                <div class="d-flex mt-5 mb-5 " id="to2">
+                         <input id="to1" type="text" placeholder="Enter the activity">
+                         <button class="btn btn-success rounded-0 " type="button" onclick="add()">Add</button>
+                </div>
+                <h3 class="" id="to3" >Activities</h3>
+                <ul id="to5">
+                   
+                </ul>
+            </div>
+            
+            <div class="col-4"></div>
+        </div>
+    </div>
+    
+</body>
+<script src="todo.js"> </script>
+</html>
